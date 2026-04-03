@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+!.env.docker.example
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+build/
+
+# Docker
+.env.docker
+.env.docker.prod
+docker-compose.override.yml
+
+# IDE and Editor
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+.AppleDouble
+.LSOverride
+*.su
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Prisma
+# Keep schema and migrations in Git for reproducible deployments.
+*.db
+*.db-journal
+
+# Testing
+coverage/
+.nyc_output/
+
+# OS files
+Thumbs.db
+*.pdb
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache/
+
+# Misc
+.cache/
+*.tar.gz
+*.rar
+.turbo/
